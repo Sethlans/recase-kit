@@ -1,0 +1,2 @@
+Let's init the real code. The utility will accept the object to recase and a series of options. The first option is to exclude some fields from the transfomarion, and a option to exclude children of that field. The second option is to preserve the initial _ for fields if present. It should the expose the method like recaseKit.toSnakeCaseCopy(object,{ exlusions[{fieldName, preserveChildren}] }). Think carefully on what you are doing. In case you have doubt refer to GEMINI.md
+~                                         

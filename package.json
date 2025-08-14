@@ -1,0 +1,27 @@
+{
+  "name": "recase-kit",
+  "version": "0.0.0",
+  "description": "An utility to deep clone object and change cases for the field names, like from camelCase to snake_case",
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepack": "npm run build"
+  },
+  "volta": {
+    "node": "22.18.0",
+    "yarn": "4.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  },
+  "packageManager": "yarn@4.2.2"
+}
